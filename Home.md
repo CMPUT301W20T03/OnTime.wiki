@@ -8,6 +8,9 @@ Welcome to the OnTime wiki!
 * xudong9 Fluctray Xudong Li
 * xxiang2 xinyuexiang Xinyue Xiang
 
+**Project Timeline**
+[Project Timeline](https://github.com/CMPUT301W20T03/OnTime/projects/1)
+
 **Project Part 2 Deliverables**
 * Product Backlog
 * User Interface Mockups and Storyboard Sequences
