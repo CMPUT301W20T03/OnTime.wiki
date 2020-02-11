@@ -68,8 +68,13 @@
 
 
 ## Offline behavior
-## US 06.01.01
-* As a driver, I want to see requests that I already accepted while offline.
+
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| ## US 06.01.01 |
+-------------|----------------
+Description  | As a driver, I want to see requests that I already accepted while offline. |
+
 
 ## US 06.02.01
 * As a rider, I want to see the current request, even if I am offline.
