@@ -1,10 +1,11 @@
 Welcome to the OnTime wiki!
-Team Members:
-yanshan kkristx Yanshan Wan
-yueling ling-zi7  Yueling Chen
-licheng LichengXie Licheng Xie
-shuangch shuangchaowang Shuangchao Wang
-xudong9 Fluctray Xudong Li
-xxiang2 xinyuexiang Xinyue Xiang
+
+**Team Members:**
+* yanshan kkristx Yanshan Wan
+* yueling ling-zi7  Yueling Chen
+* licheng LichengXie Licheng Xie
+* shuangch shuangchaowang Shuangchao Wang
+* xudong9 Fluctray Xudong Li
+* xxiang2 xinyuexiang Xinyue Xiang
 
 
