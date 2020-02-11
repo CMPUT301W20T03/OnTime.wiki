@@ -53,23 +53,23 @@
 * As a driver, I want to be notified if my ride offer was accepted.
 
 
-### Offline behavior
+## Offline behavior
 * US 06.01.01
 * As an driver, I want to see requests that I already accepted while offline.
 
 * US 06.02.01
 * As a rider, I want to see the current request, even if I am offline.
 
-### Location
+## Location
 * US 07.01.01
 * As a rider, I want to specify a start and end geo locations on a map for a request.
 
-* US 07.02.01
+### US 07.02.01
 * As a driver, I want to view start and end geo locations on a map for a request.
 
 ## Payment
 
-* US 08.01.01
+### US 08.01.01
 * As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
 
 ### US 08.02.01
