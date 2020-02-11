@@ -2,10 +2,12 @@
 
 ## Offline behavior
 [US 06.01.01](#us-060101)
+
 [US 06.02.01](#us-060201)
 
 ## Location
 [US 07.01.01](#us-070101)
+
 [US 07.02.01](#us-070201)
 
 ## Payment
