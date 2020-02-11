@@ -1,5 +1,9 @@
 # User Cases
 
+## Offline behavior
+[US 06.01.01](#us-060101)
+
+
 ## Location
 [US 07.02.01](#us-070201)
 
