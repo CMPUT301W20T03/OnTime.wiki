@@ -9,6 +9,10 @@ Welcome to the OnTime wiki!
 * xxiang2 xinyuexiang Xinyue Xiang
 
 **Project Part 2 Deliverables**
-* 
+* Product Backlog
+* User Interface Mockups and Storyboard Sequences
+* Object-Oriented Analysis
+* Glossary and Information Sources
+
 
 
