@@ -51,7 +51,7 @@
 * As a driver, I want to be notified if my ride offer was accepted.
 
 
-** Offline behavior**
+**Offline behavior**
 * US 06.01.01
 * As an driver, I want to see requests that I already accepted while offline.
 * US 06.02.01
