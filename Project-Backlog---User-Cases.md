@@ -1,8 +1,15 @@
 # User Cases
 
+## Location
+[US 07.02.01](#us-070201)
+
+## Payment
+[US 08.01.01](#us-080101)
+
 [US 08.02.01](#us-080201)
 
-### Requests
+
+## Requests
 * US 01.01.01
 * As a rider, I want to request rides between two locations.
 * US 01.02.01
@@ -61,6 +68,7 @@
 * As a rider, I want to see the current request, even if I am offline.
 
 ## Location
+
 * US 07.01.01
 * As a rider, I want to specify a start and end geo locations on a map for a request.
 
