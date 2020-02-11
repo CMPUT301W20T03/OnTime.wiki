@@ -1,6 +1,6 @@
-**User Cases**
+## User Cases
 
-**Requests**
+### Requests
 * US 01.01.01
 * As a rider, I want to request rides between two locations.
 * US 01.02.01
@@ -25,7 +25,7 @@
 * As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.
 
 
-**Status**
+### Status
 
 * US 02.01.01
 * As a rider or driver, I want to see the status of a request that I am involved in
@@ -38,11 +38,11 @@
 * As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
 
-**Searching**
+### Searching
 * US 04.01.01
 * As a driver, I want to browse and search for open requests by geo-location.
 
-**Accepting**
+### Accepting
 * US 05.01.01
 * As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
 * US 05.02.01
@@ -51,26 +51,24 @@
 * As a driver, I want to be notified if my ride offer was accepted.
 
 
-**Offline behavior**
+### Offline behavior
 * US 06.01.01
 * As an driver, I want to see requests that I already accepted while offline.
+
 * US 06.02.01
 * As a rider, I want to see the current request, even if I am offline.
-* Location
+
+### Location
 * US 07.01.01
 * As a rider, I want to specify a start and end geo locations on a map for a request.
 
 * US 07.02.01
-
 * As a driver, I want to view start and end geo locations on a map for a request.
 
-**Payment**
+### Payment
 
 * US 08.01.01
-
 * As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
 
 * US 08.02.01
-
 * As a driver I want to scan my rider's QR-Bucks to get paid!
-
