@@ -91,12 +91,21 @@ User Story ID| US 07.01.01 |
 Description  | As a rider, I want to specify a start and end geo-locations on a map for a request.
 
 ### US 07.02.01
-* As a driver, I want to view start and end geo-locations on a map for a request.
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 07.02.01 |
+Description  | As a driver, I want to view start and end geo-locations on a map for a request.
 
 ## Payment
 
 ### US 08.01.01
-* As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 08.01.01 |
+Description  | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
 
 ### US 08.02.01
-* As a driver, I want to scan my rider's QR-Bucks to get paid!
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 08.02.01 |
+Description  | As a driver, I want to scan my rider's QR-Bucks to get paid!
