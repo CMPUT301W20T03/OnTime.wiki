@@ -61,19 +61,19 @@
 
 
 ## Offline behavior
-* US 06.01.01
-* As an driver, I want to see requests that I already accepted while offline.
+## US 06.01.01
+* As a driver, I want to see requests that I already accepted while offline.
 
-* US 06.02.01
+## US 06.02.01
 * As a rider, I want to see the current request, even if I am offline.
 
 ## Location
 
-* US 07.01.01
-* As a rider, I want to specify a start and end geo locations on a map for a request.
+## US 07.01.01
+* As a rider, I want to specify a start and end geo-locations on a map for a request.
 
 ### US 07.02.01
-* As a driver, I want to view start and end geo locations on a map for a request.
+* As a driver, I want to view start and end geo-locations on a map for a request.
 
 ## Payment
 
@@ -81,4 +81,4 @@
 * As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
 
 ### US 08.02.01
-* As a driver I want to scan my rider's QR-Bucks to get paid!
+* As a driver, I want to scan my rider's QR-Bucks to get paid!
