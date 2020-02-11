@@ -77,12 +77,18 @@ Description  | As a driver, I want to see requests that I already accepted while
 
 
 ## US 06.02.01
-* As a rider, I want to see the current request, even if I am offline.
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 06.02.01 |
+Description  | As a rider, I want to see the current request, even if I am offline.
 
 ## Location
 
 ## US 07.01.01
-* As a rider, I want to specify a start and end geo-locations on a map for a request.
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 07.01.01 |
+Description  | As a rider, I want to specify a start and end geo-locations on a map for a request.
 
 ### US 07.02.01
 * As a driver, I want to view start and end geo-locations on a map for a request.
