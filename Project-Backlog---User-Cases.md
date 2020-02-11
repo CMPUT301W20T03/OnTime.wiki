@@ -1,6 +1,6 @@
 ## User Cases
 
-[US 08.02.01](####US-08.02.01)
+[US 08.02.01](####us-08.02.01)
 ### Requests
 * US 01.01.01
 * As a rider, I want to request rides between two locations.
