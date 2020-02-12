@@ -26,7 +26,7 @@
 
 
 ## Requests
-* US 01.01.01
+[US 01.01.01](#us-010101)
 * As a rider, I want to request rides between two locations.
 * US 01.02.01
 * As a rider, I want to see current request I have open.
@@ -132,3 +132,11 @@ TYPE         | DESCRIPTION
 -------------|------------
 User Story ID| US 08.02.01 |
 Description  | As a driver, I want to scan my rider's QR-Bucks to get paid!
+
+## requests
+
+### US 01.01.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 01.01.01 |
+Description  | As a rider, I want to request rides between two locations.
