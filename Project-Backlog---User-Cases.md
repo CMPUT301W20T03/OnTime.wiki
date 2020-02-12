@@ -20,6 +20,17 @@
 
 [US 1.11.01](#us-11101)
 
+### Status
+
+[US 02.01.01](#us-020101)
+
+### User profile
+[US 03.01.01](#us-030101)
+
+[US 03.02.01](#us-030201)
+
+[US 03.03.01](#us-030301)
+
 
 ## Searching
 [US 04.01.01](#us-040101)
@@ -45,90 +56,6 @@
 [US 08.01.01](#us-080101)
 
 [US 08.02.01](#us-080201)
-
-
-### Status
-
-[US 02.01.01](#us-020101)
-
-### User profile
-[US 03.01.01](#us-030101)
-
-[US 03.02.01](#us-030201)
-
-[US 03.03.01](#us-030301)
-
-
-
-## Searching
-### US 04.01.01
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 04.01.01 |
-Description  | As a driver, I want to browse and search for open requests by geo-location. |
-
-## Accepting
-### US 05.01.01
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 05.01.01 |
-Description  | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
-
-
-### US 05.02.01
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 05.02.01 |
-Description  | As a driver, I want to view the current active request.|
-
-### US 05.03.01
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 05.02.01 |
-Description  |As a driver, I want to be notified if my ride offer was accepted.|
-
-## Offline behavior
-
-### US 06.01.01 
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 06.01.01 |
-Description  | As a driver, I want to see requests that I already accepted while offline. |
-
-
-### US 06.02.01
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 06.02.01 |
-Description  | As a rider, I want to see the current request, even if I am offline.
-
-## Location
-
-### US 07.01.01
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 07.01.01 |
-Description  | As a rider, I want to specify a start and end geo-locations on a map for a request.
-
-### US 07.02.01
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 07.02.01 |
-Description  | As a driver, I want to view start and end geo-locations on a map for a request.
-
-## Payment
-
-### US 08.01.01
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 08.01.01 |
-Description  | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
-
-### US 08.02.01
-TYPE         | DESCRIPTION
--------------|------------
-User Story ID| US 08.02.01 |
-Description  | As a driver, I want to scan my rider's QR-Bucks to get paid!
 
 ## requests
 
@@ -219,6 +146,79 @@ TYPE         | DESCRIPTION
 -------------|------------
 User Story ID| US 03.03.01 |
 Description  | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+
+
+## Searching
+### US 04.01.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 04.01.01 |
+Description  | As a driver, I want to browse and search for open requests by geo-location. |
+
+## Accepting
+### US 05.01.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 05.01.01 |
+Description  | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
+
+
+### US 05.02.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 05.02.01 |
+Description  | As a driver, I want to view the current active request.|
+
+### US 05.03.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 05.02.01 |
+Description  |As a driver, I want to be notified if my ride offer was accepted.|
+
+## Offline behavior
+
+### US 06.01.01 
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 06.01.01 |
+Description  | As a driver, I want to see requests that I already accepted while offline. |
+
+
+### US 06.02.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 06.02.01 |
+Description  | As a rider, I want to see the current request, even if I am offline.
+
+## Location
+
+### US 07.01.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 07.01.01 |
+Description  | As a rider, I want to specify a start and end geo-locations on a map for a request.
+
+### US 07.02.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 07.02.01 |
+Description  | As a driver, I want to view start and end geo-locations on a map for a request.
+
+## Payment
+
+### US 08.01.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 08.01.01 |
+Description  | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
+
+### US 08.02.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 08.02.01 |
+Description  | As a driver, I want to scan my rider's QR-Bucks to get paid!
+
+
 
 
 
