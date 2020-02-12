@@ -54,9 +54,12 @@
 * As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
 
-### Searching
-* US 04.01.01
-* As a driver, I want to browse and search for open requests by geo-location.
+## Searching
+### US 04.01.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 04.01.01 |
+Description  | As a driver, I want to browse and search for open requests by geo-location. |
 
 ### Accepting
 * US 05.01.01
