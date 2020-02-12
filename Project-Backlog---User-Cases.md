@@ -1,4 +1,13 @@
 # User Cases
+## Searching
+[US 04.01.01](#us-040101)
+
+## Accepting
+[US 05.01.01](#us-050101)
+
+[US 05.02.01](#us-050201)
+
+[US 05.03.01](#us-060301)
 
 ## Offline behavior
 [US 06.01.01](#us-060101)
