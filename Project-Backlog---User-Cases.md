@@ -61,14 +61,25 @@ TYPE         | DESCRIPTION
 User Story ID| US 04.01.01 |
 Description  | As a driver, I want to browse and search for open requests by geo-location. |
 
-### Accepting
-* US 05.01.01
-* As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
-* US 05.02.01
-* As a driver, I want to view the current active request.
-* US 05.03.01
-* As a driver, I want to be notified if my ride offer was accepted.
+## Accepting
+### US 05.01.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 05.01.01 |
+Description  | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
 
+
+### US 05.02.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 05.02.01 |
+Description  | As a driver, I want to view the current active request.|
+
+### US 05.03.01
+TYPE         | DESCRIPTION
+-------------|------------
+User Story ID| US 05.02.01 |
+Description  |As a driver, I want to be notified if my ride offer was accepted.|
 
 ## Offline behavior
 
