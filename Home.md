@@ -2,7 +2,7 @@ Welcome to the OnTime wiki!
 
 **Team Members:**
 | Name       | ccid          | githubID  |
-| ------------- |:-------------:| -----:|
+| ------------- |-------------| -----|
 | Yanshan Wan     | yanshan | kkristx |
 | Yueling Chen      | yueling      |   ling-zi7 |
 | Licheng Xie | licheng      |    LichengXie  |
