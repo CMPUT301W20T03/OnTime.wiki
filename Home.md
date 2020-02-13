@@ -1,12 +1,15 @@
 Welcome to the OnTime wiki!
 
 **Team Members:**
-* yanshan kkristx Yanshan Wan
-* yueling ling-zi7  Yueling Chen
-* licheng LichengXie Licheng Xie
-* shuangch shuangchaowang Shuangchao Wang
-* xudong9 Fluctray Xudong Li
-* xxiang2 xinyuexiang Xinyue Xiang
+| Name       | ccid          | githubID  |
+| ------------- |:-------------:| -----:|
+| Yanshan Wan     | yanshan | kkristx |
+| Yueling Chen      | yueling      |   ling-zi7 |
+| Licheng Xie | licheng      |    LichengXie  |
+| Shuangchao Wang    | shuangch | shuangchaowang  |
+| Xudong Li      | xudong9      |   Fluctray |
+| Xinyue Xiang | xxiang2     |    xinyuexiang   |
+  
 
 
 [Project Timeline](https://github.com/CMPUT301W20T03/OnTime/projects/1)
