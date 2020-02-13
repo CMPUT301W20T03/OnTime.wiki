@@ -1,14 +1,14 @@
 Welcome to the OnTime wiki!
 
 **Team Members:**
-| Name       | ccid          | githubID  |
-| ------------- |-------------| -----|
-| Yanshan Wan     | yanshan | kkristx |
-| Yueling Chen      | yueling      |   ling-zi7 |
-| Licheng Xie | licheng      |    LichengXie  |
-| Shuangchao Wang    | shuangch | shuangchaowang  |
-| Xudong Li      | xudong9      |   Fluctray |
-| Xinyue Xiang | xxiang2     |    xinyuexiang   |
+| Name       | ccid          | githubID  |Photo|
+| ------------- |-------------| -----|------|
+| Yanshan Wan     | yanshan | kkristx |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/memberphoto/yanshanwang.jpeg)|
+| Yueling Chen      | yueling      |   ling-zi7 |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/memberphoto/yuelingchen.jpeg)|
+| Licheng Xie | licheng      |    LichengXie  |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/memberphoto/lichengxie.jpeg)|
+| Shuangchao Wang    | shuangch | shuangchaowang  |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/memberphoto/shuangchaowang.jpeg)|
+| Xudong Li      | xudong9      |   Fluctray |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/memberphoto/xudongli.jpeg)|
+| Xinyue Xiang | xxiang2     |    xinyuexiang   |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/memberphoto/xinyuexiang.jpeg)|
   
 
 
