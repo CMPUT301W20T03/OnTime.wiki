@@ -21,8 +21,8 @@ We want a mobile application that allows drivers to search for open and recent r
 **Project Part 2 Deliverables**
 * [Product Backlog](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
-* Object-Oriented Analysis
-* Glossary and Information Sources
+* [Object-Oriented Analysis](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
 
 [Project Timeline](https://github.com/CMPUT301W20T03/OnTime/projects/1)
 
