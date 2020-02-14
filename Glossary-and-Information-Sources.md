@@ -1,10 +1,12 @@
 **Glossary and Information Sources**
 
+**Glossary**
 
 
 
 
 **Information Source**
+
 https://github.com/CMPUT301F19T09/vibes/wiki
 https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki
 https://github.com/CMPUT301F19T20/MoodDiary
