@@ -17,13 +17,13 @@ We want a mobile application that allows drivers to search for open and recent r
 | Xinyue Xiang | xxiang2     |    xinyuexiang   |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/memberphoto/xinyuexiang.jpeg)|
   
 
-**project Contents**
-*Project Part 2 Deliverables
- * [Product Backlog](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
- * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T03/OnTime/wiki/Project- 
- Backlog---User-Cases)
- * [Object-Oriented Analysis](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
- * [Glossary and Information Sources](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
+
+**Project Part 2 Deliverables**
+* [Product Backlog](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T03/OnTime/wiki/Project- 
+Backlog---User-Cases)
+* [Object-Oriented Analysis](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
 
 [Project Timeline](https://github.com/CMPUT301W20T03/OnTime/projects/1)
 
