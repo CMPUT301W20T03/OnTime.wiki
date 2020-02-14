@@ -1,15 +1,28 @@
-**Glossary and Information Sources**
+**About Glossary and Information Sources Page**
 
-**Glossary**
+On this page, you can find any special terminology in the application domain (i.e., not programming terms). Provided a list of useful informational references or links to related or competitive products. Enter this information on your team wiki. Clearly state the open source license for your project.
+
+**Terminology**
 
 
 
 
 **Information Source**
 
+Using some design concepts from Uber APP.
+
+Previous 301 group projects:
 https://github.com/CMPUT301F19T09/vibes/wiki
 https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki
-https://github.com/CMPUT301F19T20/MoodDiary
+https://github.com/CMPUT301F19T20/MoodDiary/wiki
+
+
+
+**Competitive Apps**
+
+Uber Android | IOS
+
+Lyft Android | IOS
 
 
 **License**
