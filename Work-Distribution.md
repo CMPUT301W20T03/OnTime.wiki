@@ -13,3 +13,7 @@
 **Yanshan Wan yanshan**
 * Finished part 2 location and payment user cases.
 * Finished some parts of the UML diagram and revised it with teammates.
+
+**Yueling Chen yueling**
+* Did Part 2 User Cases location & payment part 
+* Did Part2 location/ map/ QR of UML diagram and revised with teammates.  
