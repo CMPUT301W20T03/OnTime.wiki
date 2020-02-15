@@ -5,3 +5,7 @@
 * Did Part2 parts of Glossary and Information Sources.
 * Did Part2 parts of UML and we revised it together.
 * Did wiki revisions.
+
+**Xudong Li xudong9**
+* Did Part2 User Interface Mockups
+* Did Part2 StoryBoard Sequences
