@@ -1,5 +1,7 @@
 Welcome to the OnTime wiki!
 
+[Project Timeline](https://github.com/CMPUT301W20T03/OnTime/projects/1)
+
 **Project Summary**
 
 For the CMPUT301 course project, we are to design and implement a simple, attractive, and easy-to-use Android application named OnTime.
@@ -24,5 +26,5 @@ We want a mobile application that allows drivers to search for open and recent r
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
 
-[Project Timeline](https://github.com/CMPUT301W20T03/OnTime/projects/1)
+
 
