@@ -20,11 +20,11 @@
 
 [US 1.11.01](#us-11101) Rider - Rate driver
 
-### Status
+## Status
 
 [US 02.01.01](#us-020101) Rider/Driver - See status of request involved
 
-### User profile
+## User profile
 [US 03.01.01](#us-030101) User/Rider/Driver - Profile with username and contact
 
 [US 03.02.01](#us-030201) User/Rider/Driver - Edit profile
