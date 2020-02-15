@@ -17,3 +17,7 @@
 **Yueling Chen [yueling]**
 * Did Part 2 User Cases location & payment part 
 * Did Part2 location/ map/ QR of UML diagram and revised with teammates.  
+
+**Licheng Xie [licheng]**
+* Did part2 user/Rider/Driver/Profil/Status/Request/Database of UML diagram and revised it with teammates.
+* Did the sidebar to display project part2 with the link
