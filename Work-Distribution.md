@@ -9,3 +9,7 @@
 **Xudong Li xudong9**
 * Did Part2 User Interface Mockups
 * Did Part2 StoryBoard Sequences
+
+**Yanshan Wan yanshan**
+* Finished part 2 location and payment user cases
+* Finished some parts of UML diagram and revised it with teammates
