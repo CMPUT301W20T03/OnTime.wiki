@@ -53,7 +53,7 @@ https://github.com/CMPUT301F19T20/MoodDiary/wiki
 
 
 
-**Competitive Apps**
+**Same Type Apps**
 
 Uber Android | IOS
 
