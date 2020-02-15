@@ -38,7 +38,7 @@ QR-code: Comes out the QR-code.
 
 Payment: Paying the money.
 
-Rating: A score or measurement of how good the service of the driver or behaviour of the rider is.
+Rating: A score or measurement of how good the service of the driver or behaviour of the driver is.
 
 
 **Information Source**
