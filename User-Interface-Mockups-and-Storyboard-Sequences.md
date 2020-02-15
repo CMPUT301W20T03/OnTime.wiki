@@ -1,4 +1,8 @@
+Prototype:
+
 ![](https://github.com/Fluctray/image/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20200213170119.png)
+
+Sequence Diagram:
 
 ![](https://github.com/Fluctray/image/blob/master/OnTime.png)
 
