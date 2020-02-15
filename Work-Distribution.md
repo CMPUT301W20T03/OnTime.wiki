@@ -23,6 +23,6 @@
 * Did part2 User Profil/Status/Request/Database of UML diagram and revised it with teammates.
 * Did the sidebar to display project part2 with the link
 
-**Shuangchao Wang [shuangch]
-* Did part2 User cases Request,User Profile and Status
+**Shuangchao Wang [shuangch]**
+* Did part2 User cases Request, User Profile and Status
 * Did some part of UML diagram and revised it with teammates
