@@ -55,9 +55,9 @@ https://github.com/CMPUT301F19T20/MoodDiary/wiki
 
 **Same Type Apps**
 
-Uber Android | IOS
+Uber 
 
-Lyft Android | IOS
+Lyft 
 
 
 **License**
