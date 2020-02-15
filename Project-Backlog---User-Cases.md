@@ -58,7 +58,7 @@
 
 [US 08.02.01](#us-080201) Driver - Able to scan the rider's QR Code
 
-## requests
+## Requests
 
 ### US 01.01.01
 TYPE         | DESCRIPTION
@@ -120,7 +120,7 @@ TYPE         | DESCRIPTION
 User Story ID| US 1.11.01 |
 Description  | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.
 
-## status
+## Status
 
 ### US 02.01.01
 TYPE         | DESCRIPTION
