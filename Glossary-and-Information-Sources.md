@@ -12,6 +12,7 @@ On this page, you can find any special terminology in the application domain (i.
 Using some design concepts from Uber APP.
 
 Previous 301 group projects:
+
 https://github.com/CMPUT301F19T09/vibes/wiki
 https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki
 https://github.com/CMPUT301F19T20/MoodDiary/wiki
