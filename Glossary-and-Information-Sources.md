@@ -4,7 +4,41 @@ On this page, you can find any special terminology in the application domain (i.
 
 **Terminology**
 
+User: A person who uses this App. It can be the driver and the rider.
 
+Rider: A user who wants to ride and need a driver.
+
+Driver: A user who focuses on the drive and picks up the rider.
+
+Profile: A description of someone contains information.
+
+Contact information: The details of the email or phone number.
+
+Status: User's status.
+
+Driver’s status: Whether the driver accepts the rider's request.
+
+Rider’s status: Showing the rider’s pick up location, and whether the rider cancels the request.
+
+Offline: Offline behaviour.
+
+Geo-location: The rider's start and end location.
+
+Request: The requests want to do something.
+
+Searching: Browse and search open requests.
+
+Accepting: Accept requests.
+
+Notification: To inform the rider/driver when the driver/rider's status changes.
+
+QR-bucks: The payment method in the App and can produce a QR-code.
+
+QR-code: Comes out the QR-code.
+
+Payment: Paying the money.
+
+Rating: A score or measurement of how good the service of the driver or behaviour of the rider is.
 
 
 **Information Source**
