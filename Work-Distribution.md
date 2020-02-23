@@ -21,7 +21,7 @@
 * Did Part 2 User Cases location & payment part with Yanshan
 * Did Part2 location/ map/ QR of UML diagram and revised with teammates.  
 * Did the self-location function of the map with Shuangchao.
-* Design the icon for the app
+* Design the icon of the app
 
 **Licheng Xie [licheng]**
 * Did part2 User Profil/Status/Request/Database of UML diagram and revised it with teammates.
