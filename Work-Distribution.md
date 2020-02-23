@@ -20,8 +20,8 @@
 **Yueling Chen [yueling]**
 * Did Part 2 User Cases location & payment part with Yanshan
 * Did Part2 location/ map/ QR of UML diagram and revised with teammates.  
-* Did the self-location function of the map with Shuangchao.
-* Design the icon of the app
+* Implemented the self-location function of the map with Shuangchao.
+* Designed the icon of the app and fixed details of the existing code.
 
 **Licheng Xie [licheng]**
 * Did part2 User Profil/Status/Request/Database of UML diagram and revised it with teammates.
