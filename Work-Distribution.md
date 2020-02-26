@@ -9,7 +9,10 @@
 **Xudong Li [xudong9]**
 * Did Part2 User Interface Mockups
 * Did Part2 Storyboard Sequences
-
+* Implemented sign up and sign in functionality 
+* add the input judgment in sign in and sign up
+* finished choice function that user can sign in(or sign up)as a rider( or dirver)
+  
 **Yanshan Wan [yanshan]**
 * Finished part 2 location and payment user cases.
 * Finished some parts of the UML diagram and revised it with teammates.
