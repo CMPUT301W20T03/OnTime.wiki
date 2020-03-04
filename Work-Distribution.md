@@ -4,6 +4,10 @@
 * Did Part2 User cases Searching and Accepting.
 * Did Part2 parts of Glossary and Information Sources.
 * Did Part2 parts of the UML and we revised it with teammates.
+* Made the Signup Part and implemented it functionality and part of the profile.
+* Helped with connecting app to Firebase database.
+* Part of the UI and revision.
+* Implemented login functionality and merged to review branch.
 * Did wiki revisions.
 
 **Xudong Li [xudong9]**
