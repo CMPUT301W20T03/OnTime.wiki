@@ -1,6 +1,6 @@
 Welcome to the OnTime wiki!
 
-[Project Timeline](https://github.com/CMPUT301W20T03/OnTime/projects/1)
+[Project Backlog and Work Distribution](https://github.com/CMPUT301W20T03/OnTime/projects/1)
 
 **Project Summary**
 
