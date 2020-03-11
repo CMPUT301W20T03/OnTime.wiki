@@ -39,3 +39,4 @@
 * Did some part of UML diagram and revised it with teammates
 * Implemented the self-location function of the map with yueling.
 * Implemented AutocompleteSupportFragment and GPS .
+* Implemented find mydriver function; To show driver's current location in rider's map
