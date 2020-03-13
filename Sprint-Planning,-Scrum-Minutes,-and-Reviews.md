@@ -146,6 +146,6 @@ All team members - [Code] Test Cases
 
 
 
-**Reference: **
+**Reference:**
 
 https://www.smartsheet.com/sprint-planning#preparing-for-a-sprint-planning-meeting
