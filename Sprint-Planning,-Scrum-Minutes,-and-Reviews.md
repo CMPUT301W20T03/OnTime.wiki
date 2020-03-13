@@ -60,9 +60,9 @@ Tasks:
 Work Distribution: 
 
 
-Yueling, Yanshan, Xinyue - [Code]Driver Map Activity
+Yueling, Yanshan, Xinyue - [Code]Driver Map Activity - driver view 
 
-Shuangchao, Licheng - [Code]Rider Map Activity
+Shuangchao, Licheng - [Code]Rider Map Activity - rider view
 
 Xudong - [Code]Hamburger Button
 
@@ -85,9 +85,9 @@ Work Distribution:
 
 Licheng, Xinyue - [Code] Profile
 
-Yueling, Yanshan, Xinyue - [Code]Driver Map Activity
+Yueling, Yanshan, Xinyue - [Code]Driver Map Activity - requests list view 
 
-Shuangchao, Licheng - [Code]Rider Map Activity
+Shuangchao, Licheng - [Code]Rider Map Activity - send the requests with location
 
 Xudong - [Code]Hamburger Button
 
@@ -108,13 +108,13 @@ Tasks:
 
 Work Distribution: 
 
-Licheng, Xinyue - [Code] Profile
+Licheng, Xinyue, Yanshan - [Code] Profile - list view changing
 
-Yueling, Yanshan, Xinyue - [Code]Driver Map Activity
+Yueling, Yanshan, Xinyue - [Code]Driver Map Activity - changing the details
 
-Shuangchao - [Code]Rider Map Activity
+Shuangchao - [Code]Rider Map Activity - add the driver and rider real-time location
 
-Xudong - [Code]QR Payment
+Xudong - [Code]QR Payment - camera and QR code generator
 
 
 **Mar 11th**
@@ -131,13 +131,13 @@ Tasks:
 
 Work Distribution: 
 
-Licheng, Xinyue - [Code] Profile
+Licheng, Xinyue, Yanshan - [Code] Profile - debug and read data from the database
 
-Yueling, Yanshan, Xinyue - [Code]Driver Map Activity
+Yueling, Yanshan, Xinyue - [Code]Driver Map Activity - change the status of active requests to accepts
 
-Shuangchao - [Code]Rider Map Activity
+Shuangchao - [Code]Rider Map Activity - make the realtime location and revision
 
-Xudong - [Code]QR Payment
+Xudong - [Code]QR Payment - debug something
 
 All team members - [Wiki] UML Update, Scrum, User Story.
 
