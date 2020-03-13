@@ -37,7 +37,6 @@ We want a mobile application that allows drivers to search for open and recent r
 * [Code Documentation - Javadoc]()
 * [Test Cases]()
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T03/OnTime/wiki/Glossary-and-Information-Sources)
-* [Work Distribution](https://github.com/CMPUT301W20T03/OnTime/wiki/Work-Distribution)
 
 *Addressing Feedback:
 For the part2 feedback, we made the following changes.
