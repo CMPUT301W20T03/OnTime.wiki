@@ -1,13 +1,14 @@
-**As the date of Feb 14th, 2020**
+**As the date of Mar 13th, 2020**
 
 **Xinyue Xiang [xxiang2]**
 * Did Part2 User cases Searching and Accepting.
 * Did Part2 parts of Glossary and Information Sources.
 * Did Part2 parts of the UML and we revised it with teammates.
-* Made the Signup Part and implemented it functionality and part of the profile.
+* Made the Signup Part and implemented its functionality and part of the profile.
 * Helped with connecting app to Firebase database.
 * Part of the UI and revision.
-* Implemented login functionality and merged to review branch.
+* Made part of Profile.
+* Made part of debugging.
 * Did wiki revisions.
 
 **Xudong Li [xudong9]**
