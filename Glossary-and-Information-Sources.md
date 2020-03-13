@@ -60,6 +60,12 @@ Uber
 Lyft 
 
 
+Definitions are taken from:
+
+Oxford Dictionary
+
+Merriam Webster
+
 **License**
 
 MIT License
