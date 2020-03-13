@@ -37,6 +37,7 @@ We want a mobile application that allows drivers to search for open and recent r
 * Sprint Planning, Scrum Minutes, and Reviews
 * Code Documentation - Javadoc
 * Test Cases
+* [Work Distribution](https://github.com/CMPUT301W20T03/OnTime/wiki/Work-Distribution)
 
 *Addressing Feedback:
 For the part2 feedback, we made the following changes.
