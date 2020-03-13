@@ -4,7 +4,7 @@
 
 Feb 17th: Retrospective, planning. Working a lot in reading week.
 
-Feb 23nd: Weekly scrum.
+Feb 23rd: Weekly scrum.
 
 Mar 1st: Weekly scrum.
 
@@ -44,7 +44,7 @@ Xudong - [Code]Layout/UI
 
 
 
-**Feb 23nd**
+**Feb 23rd**
 
 Type of Meeting: Scrum the working in the reading week and merge something
 
