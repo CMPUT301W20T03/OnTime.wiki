@@ -118,6 +118,7 @@ Xudong - [Code]QR Payment - camera and QR code generator
 
 
 **Mar 11th**
+
 Type of Meeting: Scrum the working in the past week and review it, begin the wiki revision.
 
 Tasks:
