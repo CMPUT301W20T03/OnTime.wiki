@@ -15,26 +15,133 @@ Mar 11th: Weekly scrum and testing and wiki updated, Review.
 
 **Feb 17th**
 
+Type of Meeting: Planning and distribute the work in reading week
+
+Tasks:
+
+(1)Assigned User Stories (only during planning)
+
+(2)Begin the coding part
+
+
+Work Distribution: 
+
+All teammates - [Wiki]Product backlog and set up GitHub projects
+
+All teammates - [Wiki]Object-oriented analysis
+
+Xudong - [Wiki]UI mockups and storyboard
+
+Xinyue - [Wiki]Glossary and information sources
+
+Xinyue - [Code]Signup
+
+Licheng, Shuangchao - [Code]Profile
+
+Yueling, Yanshan - [Code]Login
+
+Xudong - [Code]Layout/UI
 
 
 
 **Feb 23nd**
 
+Type of Meeting: Scrum the working in the reading week and merge something
+
+Tasks:
+
+(1)Finished the login and signup part, merge it into the review branch.
+
+(2)Begin the map and hamburger button.
+
+(3)Look through Google Map API documentation.
+
+
+Work Distribution: 
+
+
+Yueling, Yanshan, Xinyue - [Code]Driver Map Activity
+
+Shuangchao, Licheng - [Code]Rider Map Activity
+
+Xudong - [Code]Hamburger Button
 
 
 
 **Mar 1st**
 
+Type of Meeting: Scrum the working in the past week and merge something
+
+Tasks:
+
+(1)Finished the hamburger button, merge it into the review branch.
+
+(2)fix some map issues and profile still needs to be updated.
+
+(3)Trying to fix the profile
+
+
+Work Distribution: 
+
+Licheng, Xinyue - [Code] Profile
+
+Yueling, Yanshan, Xinyue - [Code]Driver Map Activity
+
+Shuangchao, Licheng - [Code]Rider Map Activity
+
+Xudong - [Code]Hamburger Button
 
 
 
 **Mar 8th**
 
+Type of Meeting: Scrum the working in the past week and merge something
 
+Tasks:
+
+(1)Finished the rider requests, map location, geolocation and merge it
+
+(2)profile still needs to be updated.
+
+(3)Add the QR Payment
+
+
+Work Distribution: 
+
+Licheng, Xinyue - [Code] Profile
+
+Yueling, Yanshan, Xinyue - [Code]Driver Map Activity
+
+Shuangchao - [Code]Rider Map Activity
+
+Xudong - [Code]QR Payment
 
 
 **Mar 11th**
+Type of Meeting: Scrum the working in the past week and review it, begin the wiki revision.
 
+Tasks:
+
+(1)Finished 80% functions of the requirements.
+
+(2)TODO: cancel requests and offline behavior.
+
+(3)Make the wiki.
+
+
+Work Distribution: 
+
+Licheng, Xinyue - [Code] Profile
+
+Yueling, Yanshan, Xinyue - [Code]Driver Map Activity
+
+Shuangchao - [Code]Rider Map Activity
+
+Xudong - [Code]QR Payment
+
+All team members - [Wiki] UML Update, Scrum, User Story.
+
+All team members - [Code] Test Cases
 
 
 
