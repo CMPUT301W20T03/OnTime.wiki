@@ -94,7 +94,7 @@ User Story ID| US 01.04.01 |
 Description  | As a rider, I want to cancel requests.
 Risk         | High |
 Plan         | Cancel requests and change the requests label to canceled and move to past requests.|
-Assign       | Yanshan, Yueling, Xinyue |
+Assign       |  |
 
 ### US 01.05.01
 TYPE         | DESCRIPTION
