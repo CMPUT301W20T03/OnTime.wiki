@@ -31,12 +31,14 @@ We want a mobile application that allows drivers to search for open and recent r
 **Project Part 3 Deliverables**
 
 *Addressing Feedback:
+For the part2 feedback, we made the following changes.
+(1)We changed our backlog and using the projects for control right now. You will see the updated backlog in part3.
+(2)We made more clear UML this time.
 
-Address any TA feedback on the previous project part.
 
 *Code Base of Prototype:
 
-Your source code will be inspected. The code should conform to some consistent coding convention. Your prototype should provide something tangible to the user, supporting about half the requirements. Maintain the source code in your source repository.
+Finished 80% functions and requirements.
 
 *Code Documentation:
 
@@ -61,7 +63,3 @@ Update these diagrams as appropriate.
 *Sprint Planning and Reviews:
 
 Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members to review the completed user stories.
-
-*Demonstration:
-
-During your team's assigned lab section in the week after the due date (or possibly at a mutually arranged time), you must demo your working prototype to your TA mentor. All team members have to attend the demo.
