@@ -34,7 +34,7 @@ We want a mobile application that allows drivers to search for open and recent r
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T03/OnTime/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T03/OnTime/wiki/Object-Oriented-Analysis)
 * [Sprint Planning, Scrum Minutes, and Reviews](https://github.com/CMPUT301W20T03/OnTime/wiki/Sprint-Planning,-Scrum-Minutes,-and-Reviews)
-* [Code Documentation - Javadoc](file:///Users/yueling/Desktop/OnTime/app/javadoc/index.html)
+* [Code Documentation - Javadoc](https://github.com/CMPUT301W20T03/OnTime/tree/review/app/javadoc)
 * [Test Cases](https://github.com/CMPUT301W20T03/OnTime/tree/review/app/src/test/java/com/example/ontime)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T03/OnTime/wiki/Glossary-and-Information-Sources)
 
