@@ -1,6 +1,6 @@
 **Sprint Meeting Plan**
 
-4-week sprints from Feb 17th to Mar 13rd.
+4-week sprints from Feb 17th to Mar 13th.
 
 Feb 17th: Retrospective, planning. Working a lot in reading week.
 
