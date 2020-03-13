@@ -48,8 +48,14 @@ Using some design concepts from Uber APP.
 Previous 301 group projects:
 
 https://github.com/CMPUT301F19T09/vibes/wiki
+
 https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki
+
 https://github.com/CMPUT301F19T20/MoodDiary/wiki
+
+We use lots of Google Map API:
+
+https://developers.google.com/maps/documentation
 
 
 
@@ -57,10 +63,22 @@ https://github.com/CMPUT301F19T20/MoodDiary/wiki
 
 Uber 
 
-Lyft 
+Lyft
+ 
+Gett 
+
+Curb 
+
+Flywheel 
+
+Didi Cab 
+
+Grab 
+
+Easy Taxi 
 
 
-Definitions are taken from:
+**Definitions are taken from:**
 
 Oxford Dictionary
 
