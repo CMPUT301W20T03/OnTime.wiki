@@ -33,7 +33,12 @@
 
 **Licheng Xie [licheng]**
 * Did part2 User Profil/Status/Request/Database of UML diagram and revised it with teammates.
-* Did the sidebar to display project part2 with the link
+* Did the sidebar to display project part2 with the link.
+* Made the DriverProfile, RiderProfile, edit profile.
+* Re-design the DriverView and RiderView.
+* Made the request dialog fragment to accept or cancel the request. 
+* Implemented the menu profile button with Xudong.
+* Change the UML on Wiki with Shuangchao.
 
 **Shuangchao Wang [shuangch]**
 * Did part2 User cases Request, User Profile and Status
