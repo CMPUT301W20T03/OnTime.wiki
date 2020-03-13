@@ -12,15 +12,31 @@ Mar 8th: Weekly scrum.
 
 Mar 11th: Weekly scrum and testing and wiki updated, Review.
 
+
 **Feb 17th**
+
+
+
 
 **Feb 23nd**
 
+
+
+
 **Mar 1st**
+
+
+
 
 **Mar 8th**
 
+
+
+
 **Mar 11th**
+
+
+
 
 **Reference: **
 
