@@ -38,7 +38,7 @@ We want a mobile application that allows drivers to search for open and recent r
 * [Test Cases](https://github.com/CMPUT301W20T03/OnTime/tree/review/app/src/test/java/com/example/ontime)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T03/OnTime/wiki/Glossary-and-Information-Sources)
 
-*Addressing Feedback:
+**Addressing Feedback:**
 
 For the part2 feedback, we made the following changes.
 
@@ -47,7 +47,7 @@ For the part2 feedback, we made the following changes.
 (2)We made more clear UML this time.
 
 
-*Code Base of Prototype:
+**Code Base of Prototype:**
 
 Finished 80% functions and requirements. 
 
