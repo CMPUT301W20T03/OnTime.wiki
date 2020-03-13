@@ -1,3 +1,7 @@
+Part2:
+
 ![UML](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/wiki%20source/Part2UML.png)
 
 [UML in Google Diagram](https://drive.google.com/file/d/1qEJvzxWUAFiv1SsUYgSEC2pnBaNjGlu7/view?usp=sharing)
+
+Part3:
