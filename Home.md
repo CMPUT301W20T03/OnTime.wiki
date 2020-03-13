@@ -39,14 +39,20 @@ We want a mobile application that allows drivers to search for open and recent r
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T03/OnTime/wiki/Glossary-and-Information-Sources)
 
 *Addressing Feedback:
+
 For the part2 feedback, we made the following changes.
+
 (1)We changed our backlog and using the projects for control right now. You will see the updated backlog in part3.
+
 (2)We made more clear UML this time.
 
 
 *Code Base of Prototype:
 
-Finished 80% functions and requirements.
+Finished 80% functions and requirements. 
 
+The codebase still needs to do is: 
+
+Offline Behavior and PAST Requests
 
 
