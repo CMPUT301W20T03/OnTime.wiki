@@ -57,6 +57,10 @@ We use lots of Google Map API:
 
 https://developers.google.com/maps/documentation
 
+*Code Reference*
+
+https://stackoverflow.com/questions/49659549/how-to-show-a-firestore-collection-in-an-android-listview-using-an-adapter
+
 
 
 **Same Type Apps**
