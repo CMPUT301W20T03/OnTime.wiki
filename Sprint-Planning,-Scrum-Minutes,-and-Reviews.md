@@ -185,7 +185,6 @@ Work Distribution:
 Licheng, Xinyue - [Code] Showing the driver details
 
 Yueling, Yanshan, Shuangchao - [Code] Map activity - debug the cancel requests and add connections between each 
-
 activity
 
 Xudong - [Code] Offline Behavior 
