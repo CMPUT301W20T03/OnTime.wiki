@@ -145,6 +145,79 @@ All team members - [Wiki] UML Update, Scrum, User Story.
 All team members - [Code] Test Cases
 
 
+**Mar 18th**
+
+Type of Meeting: Scrum the working in the past week.
+
+Tasks:
+
+(1)cancel requests 
+
+(2)Debug the map part
+
+
+Work Distribution: 
+
+Licheng, Xinyue, Yanshan - [Code] Profile - debug and read data from the database
+
+Yueling, Yanshan, Xinyue - [Code] Driver Map Activity - accept requests
+
+Shuangchao, Xudong - [Code] Rider Map Activity - make the cancel requests
+
+All team members - [Code] Debug
+
+
+**Mar 25 th**
+
+Type of Meeting: Scrum the working in the past week. Prepare for part4 and demo
+
+Tasks:
+
+(1)cancel requests debug 
+
+(2)Showing the driver details
+
+(3)Offline Behavior - Shared Preferences
+
+
+Work Distribution: 
+
+Licheng, Xinyue - [Code] Showing the driver details
+
+Yueling, Yanshan, Shuangchao - [Code] Map activity - debug the cancel requests and add connections between each 
+
+activity
+
+Xudong - [Code] Offline Behavior 
+
+All team members - [Code] Debug
+
+All team members - [Demo] Video, Merge the code base, presentation
+
+
+**Apr 1st**
+
+Type of Meeting: Warp up, demo, continue doing part4 wiki
+
+Tasks:
+
+(1)Finished code base.
+
+(2)Prepare the demo, merge the code base and record the video.
+
+(3)Make the wiki.
+
+
+Work Distribution: 
+
+All team members - [Wiki] UML Update, Scrum, User Story
+
+All team members - [Code] Test Cases
+
+All team members - [Code] Debug
+
+All team members - [Demo] Presentation
+
 
 **Reference:**
 
