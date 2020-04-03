@@ -53,6 +53,36 @@ Finished 80% functions and requirements.
 
 The codebase still needs to do is: 
 
-Offline Behavior and PAST Requests
+Offline Behavior
 
 
+**Project Part 4 Deliverables**
+
+* [Product Backlog](https://github.com/CMPUT301W20T03/OnTime/wiki/Project-Backlog---User-Cases)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T03/OnTime/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [Object-Oriented Analysis](https://github.com/CMPUT301W20T03/OnTime/wiki/Object-Oriented-Analysis)
+* [Sprint Planning, Scrum Minutes, and Reviews](https://github.com/CMPUT301W20T03/OnTime/wiki/Sprint-Planning,-Scrum-Minutes,-and-Reviews)
+* [Code Documentation - Javadoc](https://github.com/CMPUT301W20T03/OnTime/tree/review/app/part4_javadoc)
+* [Test Cases](https://github.com/CMPUT301W20T03/OnTime/tree/review/app/src/test/java/com/example/ontime)
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T03/OnTime/wiki/Glossary-and-Information-Sources)
+
+**Addressing Feedback:**
+
+For the part3 feedback, we made the following changes.
+
+(1)We changed our backlog.
+
+(2)We made more clear UML this time.
+
+(3)We add more codebase.
+
+(4)We revised our test cases.
+
+
+**Code Base of Prototype:**
+
+Finished the requirements. But meet bug in the notification, so we do not show that in demo.
+
+Extra Features: Logo, Welcome Page, Polyline.
+
+Other Things can be evolved: Phonecall, Pickup location, Add Photo Of User.
