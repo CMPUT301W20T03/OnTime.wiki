@@ -197,7 +197,7 @@ All team members - [Demo] Video, Merge the code base, presentation
 
 **Apr 1st**
 
-Type of Meeting: Warp up, demo, continue doing part4 wiki
+Type of Meeting: Warm-up, demo, continue doing part4 wiki
 
 Tasks:
 
