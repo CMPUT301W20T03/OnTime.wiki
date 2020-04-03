@@ -8,4 +8,8 @@ Part3:
 
 ![UML](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/wiki%20source/Part3%20UML.png)
 
-[UML in Google Diagram](https://drive.google.com/file/d/1vTbuEo6QvZjYQGGqSx4CQe3ItIK0yj7b/view?usp=sharing)
+[UML in Google Drive](https://drive.google.com/file/d/1vTbuEo6QvZjYQGGqSx4CQe3ItIK0yj7b/view?usp=sharing)
+
+Part4:
+![UML](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/wiki%20source/Part4%20UML.png)
+[UML in Google Drive](https://drive.google.com/file/d/1mmAgSNVjZxR82iQc9NpbsTCOpVEAye7K/view?usp=sharing)
