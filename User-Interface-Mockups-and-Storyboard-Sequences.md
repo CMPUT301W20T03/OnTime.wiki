@@ -26,7 +26,7 @@ Part3 Sequence Diagram:
 ![](https://github.com/Fluctray/image/blob/master/part3%20on%20time.png)
 
 
-Part3 [Prototype demo](hhttps://www.figma.com/proto/eSuug7lOPYpSrMf7teXUeM/OnTime?node-id=153%3A3045&scaling=scale-down)
+Part3 [Prototype demo](https://www.figma.com/proto/eSuug7lOPYpSrMf7teXUeM/OnTime?node-id=153%3A3045&scaling=scale-down)
 
 
                                                  PART 4
@@ -38,7 +38,7 @@ Part4 Prototype:
 
 Part4 Sequence Diagram:
 
-![](https://github.com/Fluctray/image/blob/master/part3%20on%20time.png)
+![](https://github.com/Fluctray/image/blob/master/part4%20OnTime%20sequence.png)
 
 
 Part4 [Prototype demo](https://www.figma.com/proto/eSuug7lOPYpSrMf7teXUeM/OnTime?node-id=177%3A1844&scaling=scale-down)
