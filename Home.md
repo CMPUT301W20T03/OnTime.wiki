@@ -11,7 +11,7 @@ We want a mobile application that allows drivers to search for open and recent r
 **Team Members:**
 | Name       | ccid          | githubID  |Photo|
 | ------------- |-------------| -----|------|
-| Yanshan Wan     | yanshan | kkristx |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/wiki%20source/memberphoto/yanshanwang.jpeg)|
+| Yanshan Wan     | yanshan | yanshan24 |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/wiki%20source/memberphoto/yanshanwang.jpeg)|
 | Yueling Chen      | yueling      |   ling-zi7 |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/wiki%20source/memberphoto/yuelingchen.jpeg)|
 | Licheng Xie | licheng      |    LichengXie  |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/wiki%20source/memberphoto/lichengxie.jpeg)|
 | Shuangchao Wang    | shuangch | shuangchaowang  |![](https://github.com/CMPUT301W20T03/OnTime/blob/master/doc/wiki%20source/memberphoto/shuangchaowang.jpeg)|
