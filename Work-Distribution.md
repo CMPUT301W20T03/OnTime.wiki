@@ -15,6 +15,9 @@
 * Did Part2 User Interface Mockups
 * Did Part2 Storyboard Sequences
 * Implemented sign up and sign in functionality 
+* Finished Hamburger Menu part
+* Finished wallet function
+* Implemented the function of generating QR code and scanning QR code
 * add the input judgment in sign in and sign up
 * finished choice function that user can sign in(or sign up)as a rider( or dirver)
   
